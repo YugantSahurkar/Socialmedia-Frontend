@@ -70,8 +70,8 @@ const dispatch = useDispatch();
           <img
             className="ml-5"
             width={"300px"}
-            src="https://www.edigitalagency.com.au/wp-content/uploads/new-Twitter-logo-x-black-png.png"
-            alt="img"
+            src="https://freepnglogo.com/images/all_img/logo-x-modern-2023-7cbd.png"
+            alt=""
           />
         </div>
         <div className="my-5">
